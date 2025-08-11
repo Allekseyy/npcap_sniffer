@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/npcap_test.dir/embed.manifest"
