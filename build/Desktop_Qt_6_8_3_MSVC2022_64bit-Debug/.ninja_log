@@ -1,8 +1,0 @@
-# ninja log v6
-28	110	7766173168749634	npcap_test_autogen/timestamp	9fedd96b8d4abefb
-28	110	7766173168749634	npcap_test_autogen/mocs_compilation.cpp	9fedd96b8d4abefb
-28	110	7766173168749634	C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/npcap_test_autogen/timestamp	9fedd96b8d4abefb
-28	110	7766173168749634	C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/npcap_test_autogen/mocs_compilation.cpp	9fedd96b8d4abefb
-113	153	7766166893968975	CMakeFiles/npcap_test.dir/npcap_test_autogen/mocs_compilation.cpp.obj	46823d201a147d75
-126	959	7766169756801460	CMakeFiles/npcap_test.dir/main.cpp.obj	10b608fffe7c4a2c
-111	542	7766173169530700	npcap_test.exe	d9f81bfaf947e7a6

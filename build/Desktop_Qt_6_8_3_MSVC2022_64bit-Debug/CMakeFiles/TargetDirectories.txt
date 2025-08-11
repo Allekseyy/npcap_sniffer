@@ -1,8 +1,0 @@
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/npcap_test.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/list_install_components.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/install.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/install/local.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/npcap_test_autogen_timestamp_deps.dir
-C:/work/sxope/npcap_test/build/Desktop_Qt_6_8_3_MSVC2022_64bit-Debug/CMakeFiles/npcap_test_autogen.dir
